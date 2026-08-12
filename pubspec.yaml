@@ -1,7 +1,7 @@
 name: pokedex_flutter
 description: PokéFlu — a modern, portfolio-ready Pokédex built with Flutter, Clean Architecture, and PokeAPI.
-publish_to: 'none'
-version: 1.0.0+1
+publish_to: "none"
+version: 5.2.0+1
 
 environment:
   sdk: ^3.9.2
